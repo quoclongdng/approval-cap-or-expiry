@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article."
+title: "Limit the Amount or Limit the Time? Token Approval Controls Against Approval Phishing on Ethereum"
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Quoc Long
+    email: nguyenquoclong1@dtu.edu.vn
+    orcid: "https://orcid.org/0009-0004-3407-1728"
+    affiliation: "School of Data & Artificial Intelligence (SDA), Duy Tan University"
+  - family-names: Nguyen
+    given-names: Huu-Phuc
+    affiliation: "School of Data & Artificial Intelligence (SDA), Duy Tan University"
+  - family-names: Nguyen
+    given-names: Phuc Minh Tu
+    affiliation: "School of Data & Artificial Intelligence (SDA), Duy Tan University"
+  - family-names: Mai
+    given-names: Thi Thanh Truc
+    affiliation: "School of Data & Artificial Intelligence (SDA), Duy Tan University"
+license: MIT
+repository-code: "https://github.com/quoclongdng/approval-cap-or-expiry"

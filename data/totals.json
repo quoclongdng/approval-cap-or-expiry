@@ -1,0 +1,5 @@
+{
+ "period1": {"total_loss_usd": 168627698.22, "permit2_loss_usd": 148802.3, "permit2_loss_usdt_usd": 9972},
+ "period2": {"total_loss_usd": 89162015.64, "permit2_loss_usd": 3746534.38, "permit2_loss_usdt_usd": 986857},
+ "period3": {"total_loss_usd": 13507155.16, "permit2_loss_usd": 1193436.47, "permit2_loss_usdt_usd": 483924}
+}
