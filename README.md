@@ -11,7 +11,7 @@ pip install -r requirements.txt
 python reproduce.py
 ```
 
-This takes less than a minute and needs no network. It writes `output/results.json` (all averted shares, costs and intervals), `output/tables.txt` and the trade-off figure.
+This takes less than a minute and needs no network. It writes `output/results.json` (all averted shares, costs and intervals), `output/tables.txt` and the trade-off figure. The added transactions in the figure and in the article are `cost_four_tokens_net_transactions` in `output/results.json`: re-approvals plus USDT resets to zero, minus approvals made with an empty wallet, which would only be postponed.
 
 ## Contents
 

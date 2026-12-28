@@ -179,12 +179,13 @@ def figure(res):
                 y, x = a[f"loss_{name}"], c[f"reapprovals_{name}{suffix}"]
                 ax.errorbar(x[0], y[0], xerr=[[x[0] - x[1]], [x[2] - x[0]]], yerr=[[y[0] - y[1]], [y[2] - y[0]]], fmt="s" if "cap" in name else "o", color="#0072B2" if "cap" in name else "#D55E00", capsize=2, lw=0.8)
                 if block == "cost_four_tokens" and "cap" in name:
-                    ax.plot(res[period]["cost_four_tokens_with_resets"][f"actions_{name}"][0], y[0], "s", mfc="white", color="#0072B2")
-                ax.annotate(CONTROLS[name], (x[0], y[0]), textcoords="offset points", xytext=(5, -11), fontsize=7)
+                    ax.plot(res[period]["cost_four_tokens_net_transactions"][f"net_transactions_{name}"][0], y[0], "s", mfc="white", color="#0072B2")
+                short, offset = {"cap": ("1x", (4, 6)), "cap_double": ("2x", (-14, 5)), "expiry_24h": ("24 hours", (5, -11)), "expiry_7d": ("7 days", (5, -11))}[name]
+                ax.annotate(short, (x[0], y[0]), textcoords="offset points", xytext=offset, fontsize=7)
             ax.set(title=f"{title}, {label}", xlim=(0, 45), ylim=(55, 100))
             ax.title.set_fontsize(8)
         row[0].set_ylabel("Loss averted (%)")
-    fig.supxlabel("Additional actions per 100 legitimate uses (filled: re-approvals; hollow: re-approvals plus USDT resets)", fontsize=8)
+    fig.supxlabel("Per 100 legitimate uses (filled: extra re-approvals; hollow: added transactions)\nSquares: cap at the balance (1x) or twice the balance (2x). Circles: expiry.", fontsize=8)
     fig.tight_layout()
     for ext in ("pdf", "png"):
         fig.savefig(ROOT / f"output/tradeoff.{ext}", dpi=300)
